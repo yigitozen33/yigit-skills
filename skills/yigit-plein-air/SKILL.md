@@ -1,6 +1,6 @@
 ---
 name: yigit-plein-air
-description: "Bir konuyu ya da eldeki fotoğrafı dijital plein air eskizi olarak boyatır: ışığın türüne göre açık ve koyu payı, aynı koyulukta kıpırdayan renkler, odakta keskin kenar. Işığı seçtirir, resmi dört tona böldürür. Fotoğrafı görsel modeli kullanmadan kodla boyar; fotoğraf yoksa üretici için İngilizce prompt yazar. Çıkanı ölçer, gerekirse rengini fotoğrafa çeker. Şunlarda kullan: \"plein air yap\", \"bu tarzda resim\", \"boyanmış gibi olsun\", \"ışık eskizi\", \"bu fotoğrafı resme çevir\", \"Gordillo tarzı\", \"renkleri daha gerçekçi olsun\", \"painterly illustration\", \"plein air painting\". Cam 3B için yigit-cam-sahne, çizgi illüstrasyon için line-illustrations kullan."
+description: "Paints a photo as a digital plein air sketch in Python code, with no image model. Reads the light, splits the scene into four tones, paints it layer by layer, then measures the result against the photo. Without a photo, writes an English prompt for an image generator. Use for: \"paint this photo\", \"turn this photo into a painting\", \"plein air painting\", \"painterly illustration\", \"plein air yap\", \"bu fotoğrafı resme çevir\", \"boyanmış gibi olsun\"."
 ---
 
 # Plein air eskizi
