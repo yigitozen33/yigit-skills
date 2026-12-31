@@ -10,6 +10,8 @@ npx skills add yigitozen33/yigit-skills
 
 Give it a photo, get a painting. There is no image model: Claude reads the photo and writes Python that paints it, stroke by stroke.
 
+![Seven photos and the seven paintings made from them, side by side on a strip of slide film](assets/film.jpg)
+
 ### Use it
 
 Give Claude a photo and say:
